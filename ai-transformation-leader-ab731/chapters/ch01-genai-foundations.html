@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Certification Library">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <title>Chapter 1 · Generative AI Foundations — AB-731</title>
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/shell.css">
+</head>
+<body data-page="chapter" data-book="ab731" data-chapter="ch01" data-data="CH01" data-root="../.." data-book-root="..">
+  <div class="backdrop"></div>
+  <div class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <div class="main">
+      <header class="topbar">
+        <button class="btn ghost small" id="menu-toggle" type="button" aria-label="Open menu">☰</button>
+        <span class="crumb">Chapter 01 / 08</span>
+        <button class="btn small" id="print-cheat" type="button">Print cheat sheet</button>
+        <button class="btn small" id="theme-toggle" type="button"><span class="theme-label">Light</span></button>
+      </header>
+
+      <article class="chapter">
+        <div class="eyebrow">Chapter 01 <span>Generative AI Foundations</span></div>
+        <h1>Generative AI foundations</h1>
+        <p class="lead">Before you can champion AI transformation, you must be able to tell what generative AI is
+          (and is not), how models are chosen, what drives cost, and where the risks are. This is the base for all
+          business-value questions.</p>
+
+        <div class="big-picture">
+          <div class="eyebrow">Core idea</div>
+          <p>Generative AI creates new content; traditional AI classifies or predicts. Match the business need to the
+            right AI type, size the cost (tokens), and plan for fabrication and bias.</p>
+        </div>
+
+        <section>
+          <h2><span class="kicker">Recall check</span>5 things you must remember</h2>
+          <ol class="recall">
+            <li><details><summary>Generative AI vs other AI?</summary>
+              <p>Generative AI produces new content (text, code, images). Traditional AI predicts, classifies, or scores.</p></details></li>
+            <li><details><summary>Pretrained vs fine-tuned models?</summary>
+              <p>Pretrained = general foundation model; fine-tuned = adapted with your data for a specific task/domain.</p></details></li>
+            <li><details><summary>What drives generative AI cost?</summary>
+              <p>Tokens (input + output), model choice, and usage volume — judged against ROI.</p></details></li>
+            <li><details><summary>Main challenges of generative AI?</summary>
+              <p>Fabrication (hallucination), reliability, and bias.</p></details></li>
+            <li><details><summary>When does generative AI add business value?</summary>
+              <p>When work is content-heavy and scalable — drafting, summarizing, answering — with checks in place.</p></details></li>
+          </ol>
+        </section>
+
+        <section id="ghi-chu-khai-niem">
+          <h2><span class="kicker">Notes</span>Generative AI vs other AI</h2>
+          <p><strong>Traditional AI / machine learning</strong> learns patterns to <em>predict, classify, rank, or
+            forecast</em> (e.g., churn prediction, fraud scoring). <strong>Generative AI</strong> uses large pretrained
+            models to <em>create new content</em> — text, summaries, code, images — in response to a prompt.</p>
+          <ul>
+            <li>Summarizing emails, drafting proposals, answering questions → <strong>generative AI</strong>.</li>
+            <li>Predicting churn, classifying tickets, forecasting demand → <strong>machine learning</strong>.</li>
+          </ul>
+        </section>
+
+        <section id="ghi-chu-mo-hinh">
+          <h2><span class="kicker">Notes</span>Models: pretrained vs fine-tuned</h2>
+          <table>
+            <thead><tr><th>Type</th><th>What it is</th><th>When to use</th></tr></thead>
+            <tbody>
+              <tr><td>Pretrained (foundation)</td><td>General model trained on broad data</td><td>Fast start, general tasks, no proprietary data yet</td></tr>
+              <tr><td>Fine-tuned</td><td>Adapted with your own examples to change behavior/format/domain</td><td>Specific style, terminology, or classification needs</td></tr>
+            </tbody>
+          </table>
+          <p>Choosing the right model is a business decision: the most capable model is not always the best value if a
+            smaller model meets the need at lower cost.</p>
+        </section>
+
+        <section id="ghi-chu-chi-phi">
+          <h2><span class="kicker">Notes</span>Cost drivers and ROI</h2>
+          <p>Generative AI usage is measured in <em class="term">tokens</em> — the small units of text a model processes.
+            Both the input (prompt + context) and the output (generated response) count. Cost rises with:</p>
+          <ul>
+            <li><strong>Tokens</strong> — longer prompts and longer answers cost more.</li>
+            <li><strong>Model choice</strong> — premium/larger models cost more per token.</li>
+            <li><strong>Volume</strong> — number of users and requests.</li>
+          </ul>
+          <p>ROI is not just cost: weigh time saved, quality gains, and adoption. A cheap model that fails the task is a
+            bad deal; an expensive model on a low-value task is also a bad deal.</p>
+        </section>
+
+        <section id="ghi-chu-thach-thuc">
+          <h2><span class="kicker">Notes</span>Challenges and business value</h2>
+          <p>Generative AI's key limitations:</p>
+          <ul>
+            <li><strong>Fabrication (hallucination)</strong> — confident but false output.</li>
+            <li><strong>Reliability</strong> — may vary between runs or fail on edge cases.</li>
+            <li><strong>Bias</strong> — reflects patterns in training data.</li>
+          </ul>
+          <p>It adds value when work is content-heavy and scalable: summarizing large volumes, drafting first versions,
+            answering common questions, freeing people for higher-value work. High-stakes, deterministic decisions still
+            need human review and controls.</p>
+        </section>
+
+        <section>
+          <h2><span class="kicker">Practice</span>Apply it</h2>
+          <ul class="drills">
+            <li><b>1. Classify a use case</b>Take three requests (summarize contracts, predict late payments, draft a reply) and label each genAI or ML.</li>
+            <li><b>2. Choose a model</b>For a high-volume, low-complexity task, compare a small pretrained model vs a premium model on cost and quality.</li>
+            <li><b>3. Estimate cost</b>Identify what raises token cost in a long chat with attached documents.</li>
+            <li><b>4. Spot the risk</b>Write one sentence on how you would catch fabrication in a customer-facing draft.</li>
+          </ul>
+        </section>
+
+        <section id="cheat-sheet" class="cheatsheet">
+          <h2><span class="kicker">One page</span>Cheat sheet</h2>
+          <div class="cheat-grid">
+            <div>
+              <h3>AI types</h3>
+              <ul class="cheat-list">
+                <li>GenAI = create content</li>
+                <li>ML = predict / classify / rank</li>
+                <li>Pretrained = general</li>
+                <li>Fine-tuned = adapted to your data</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Cost</h3>
+              <ul class="cheat-list">
+                <li>Unit = token (in + out)</li>
+                <li>Drivers: tokens, model, volume</li>
+                <li>Judge against ROI</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Risks</h3>
+              <ul class="cheat-list">
+                <li>Fabrication</li>
+                <li>Reliability</li>
+                <li>Bias</li>
+                <li>Human review for high stakes</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <div class="mark-read" style="margin-top:32px">
+          <button class="btn" id="mark-read" type="button">Mark as read</button>
+          <span class="read-note" id="read-note">Mark the chapter as read to track your progress.</span>
+        </div>
+
+        <section class="quiz panel" id="quiz" style="margin-top:34px">
+          <div class="panel-head">
+            <h2><span class="kicker">Check</span>Quiz</h2>
+            <span class="badge" id="quiz-meta">Q1</span>
+          </div>
+          <div id="quiz-body"></div>
+        </section>
+
+        <section class="cards" id="flashcards" style="margin-top:34px">
+          <div class="panel-head">
+            <h2><span class="kicker">Active recall</span>Flashcards</h2>
+            <span class="badge" id="cards-meta">1/12</span>
+          </div>
+          <div class="panel" id="cards-body"></div>
+        </section>
+
+        <nav class="pager">
+          <a href="../index.html"><span>Overview</span><strong>All chapters</strong></a>
+          <a class="next" href="ch02-prompting-grounding.html"><span>Next chapter</span><strong>2 · Prompting, grounding &amp; RAG</strong></a>
+        </nav>
+      </article>
+    </div>
+  </div>
+
+  <script src="../data/book.js"></script>
+  <script src="../data/ch01.js"></script>
+  <script src="../../assets/version.js"></script>
+  <script src="../../assets/shell.js"></script>
+  <script src="../../assets/quiz.js"></script>
+  <script src="../../assets/cards.js"></script>
+  <script src="../../assets/pwa.js"></script>
+  <script src="../../assets/firebase-config.js"></script>
+  <script src="../../assets/sync.js"></script>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Certification Library">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <title>Chapter 6 · Foundry Tools — AB-731</title>
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/shell.css">
+</head>
+<body data-page="chapter" data-book="ab731" data-chapter="ch06" data-data="CH06" data-root="../.." data-book-root="..">
+  <div class="backdrop"></div>
+  <div class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <div class="main">
+      <header class="topbar">
+        <button class="btn ghost small" id="menu-toggle" type="button" aria-label="Open menu">☰</button>
+        <span class="crumb">Chapter 06 / 08</span>
+        <button class="btn small" id="print-cheat" type="button">Print cheat sheet</button>
+        <button class="btn small" id="theme-toggle" type="button"><span class="theme-label">Light</span></button>
+      </header>
+
+      <article class="chapter">
+        <div class="eyebrow">Chapter 06 <span>Foundry Tools</span></div>
+        <h1>Foundry Tools (Azure AI)</h1>
+        <p class="lead">When Copilot's prebuilt experiences are not enough, Microsoft Foundry and its tools let you
+          build and run custom AI applications on Azure — choosing the right model and tool for the business need.</p>
+
+        <div class="big-picture">
+          <div class="eyebrow">Core idea</div>
+          <p>Foundry is the platform; its tools (Vision, Search, model catalog) are building blocks. Match the tool to
+            the task, and weigh scalability, security, and cost.</p>
+        </div>
+
+        <section>
+          <h2><span class="kicker">Recall check</span>5 things you must remember</h2>
+          <ol class="recall">
+            <li><details><summary>What is Microsoft Foundry?</summary>
+              <p>A platform to build, evaluate, and deploy AI apps and models on Azure.</p></details></li>
+            <li><details><summary>What are Foundry Tools?</summary>
+              <p>Prebuilt AI capabilities such as Azure AI Vision and Azure AI Search.</p></details></li>
+            <li><details><summary>How do you choose a model?</summary>
+              <p>Match model capability and cost to the task; the most capable is not always the best value.</p></details></li>
+            <li><details><summary>Benefits of the platform?</summary>
+              <p>Scalability, enterprise security, and integration with Azure services.</p></details></li>
+            <li><details><summary>What does Azure AI Search add?</summary>
+              <p>Indexing and retrieval over your content — the foundation for RAG.</p></details></li>
+          </ol>
+        </section>
+
+        <section id="ghi-chu-foundry">
+          <h2><span class="kicker">Notes</span>Microsoft Foundry</h2>
+          <p><em class="term">Microsoft Foundry</em> (Azure AI Foundry) is the platform for building generative AI
+            applications: a model catalog, development tools, evaluation, and deployment. It gives teams the building
+            blocks to create custom AI solutions while inheriting Azure's scale and security.</p>
+        </section>
+
+        <section id="ghi-chu-tools">
+          <h2><span class="kicker">Notes</span>Foundry Tools</h2>
+          <table>
+            <thead><tr><th>Tool</th><th>What it does</th></tr></thead>
+            <tbody>
+              <tr><td>Azure AI Vision</td><td>Analyze images — detect objects, read text, describe scenes</td></tr>
+              <tr><td>Azure AI Search</td><td>Index and retrieve your content; powers RAG grounding</td></tr>
+              <tr><td>Foundry model catalog</td><td>Choose among models by capability, cost, and task</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section id="ghi-chu-chon-model">
+          <h2><span class="kicker">Notes</span>Matching models to business needs</h2>
+          <ul>
+            <li><strong>Task fit</strong> — generate, summarize, classify, extract, or reason.</li>
+            <li><strong>Quality vs cost</strong> — pick the smallest model that meets the bar.</li>
+            <li><strong>Scale and latency</strong> — expected volume and response-time needs.</li>
+            <li><strong>Security and compliance</strong> — data residency, access, and governance requirements.</li>
+          </ul>
+          <div class="callout">Foundry lets you evaluate models before committing, so decisions are evidence-based
+            rather than guesswork.</div>
+        </section>
+
+        <section>
+          <h2><span class="kicker">Practice</span>Apply it</h2>
+          <ul class="drills">
+            <li><b>1. Pick a tool</b>Choose Vision vs Search vs a generative model for three scenarios.</li>
+            <li><b>2. Right-size</b>Defend choosing a smaller model for a high-volume task.</li>
+            <li><b>3. Plan RAG</b>Explain how Azure AI Search and a model combine for grounded answers.</li>
+            <li><b>4. Check compliance</b>List two requirements to verify before deploying.</li>
+          </ul>
+        </section>
+
+        <section id="cheat-sheet" class="cheatsheet">
+          <h2><span class="kicker">One page</span>Cheat sheet</h2>
+          <div class="cheat-grid">
+            <div>
+              <h3>Foundry</h3>
+              <ul class="cheat-list">
+                <li>Build, evaluate, deploy AI apps</li>
+                <li>Model catalog</li>
+                <li>Azure scale + security</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Tools</h3>
+              <ul class="cheat-list">
+                <li>Vision = images</li>
+                <li>Search = retrieve (RAG)</li>
+                <li>Catalog = model choice</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Choose model by</h3>
+              <ul class="cheat-list">
+                <li>Task fit</li>
+                <li>Quality vs cost</li>
+                <li>Scale + latency</li>
+                <li>Security + compliance</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <div class="mark-read" style="margin-top:32px">
+          <button class="btn" id="mark-read" type="button">Mark as read</button>
+          <span class="read-note" id="read-note">Mark the chapter as read to track your progress.</span>
+        </div>
+
+        <section class="quiz panel" id="quiz" style="margin-top:34px">
+          <div class="panel-head">
+            <h2><span class="kicker">Check</span>Quiz</h2>
+            <span class="badge" id="quiz-meta">Q1</span>
+          </div>
+          <div id="quiz-body"></div>
+        </section>
+
+        <section class="cards" id="flashcards" style="margin-top:34px">
+          <div class="panel-head">
+            <h2><span class="kicker">Active recall</span>Flashcards</h2>
+            <span class="badge" id="cards-meta">1/12</span>
+          </div>
+          <div class="panel" id="cards-body"></div>
+        </section>
+
+        <nav class="pager">
+          <a href="ch05-extend-build.html"><span>Previous chapter</span><strong>5 · Extend &amp; build</strong></a>
+          <a class="next" href="ch07-responsible-ai.html"><span>Next chapter</span><strong>7 · Responsible AI &amp; governance</strong></a>
+        </nav>
+      </article>
+    </div>
+  </div>
+
+  <script src="../data/book.js"></script>
+  <script src="../data/ch06.js"></script>
+  <script src="../../assets/version.js"></script>
+  <script src="../../assets/shell.js"></script>
+  <script src="../../assets/quiz.js"></script>
+  <script src="../../assets/cards.js"></script>
+  <script src="../../assets/pwa.js"></script>
+  <script src="../../assets/firebase-config.js"></script>
+  <script src="../../assets/sync.js"></script>
+</body>
+</html>

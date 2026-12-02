@@ -1,18 +1,35 @@
-const VERSION = "2026-11-18-20";
+const VERSION = "2026-11-18-21";
 const CACHE = "lc-static-" + VERSION;
-const BOOK = "github-copilot-gh300/";
-const CHAPTERS = [
-  "ch01-overview.html",
-  "ch02-responsible.html",
-  "ch03-ide.html",
-  "ch04-cli-advanced.html",
-  "ch05-data-architecture.html",
-  "ch06-prompt-engineering.html",
-  "ch07-productivity.html",
-  "ch08-privacy.html"
+const BOOKS = [
+  {
+    dir: "github-copilot-gh300/",
+    chapters: [
+      "ch01-overview.html",
+      "ch02-responsible.html",
+      "ch03-ide.html",
+      "ch04-cli-advanced.html",
+      "ch05-data-architecture.html",
+      "ch06-prompt-engineering.html",
+      "ch07-productivity.html",
+      "ch08-privacy.html"
+    ]
+  },
+  {
+    dir: "ai-transformation-leader-ab731/",
+    chapters: [
+      "ch01-genai-foundations.html",
+      "ch02-prompting-grounding.html",
+      "ch03-secure-ai-ml.html",
+      "ch04-copilot-apps.html",
+      "ch05-extend-build.html",
+      "ch06-foundry-tools.html",
+      "ch07-responsible-ai.html",
+      "ch08-adoption-licensing.html"
+    ]
+  }
 ];
 
-const PRECACHE = [
+const BASE = [
   "./",
   "index.html",
   "manifest.webmanifest",
@@ -30,14 +47,21 @@ const PRECACHE = [
   "assets/favicon.svg",
   "assets/icons/icon-192.png",
   "assets/icons/icon-512.png",
-  "assets/data/library.js",
-  BOOK + "index.html",
-  BOOK + "mock.html",
-  BOOK + "wrong.html",
-  BOOK + "data/book.js"
-]
-  .concat(CHAPTERS.map((file) => BOOK + "chapters/" + file))
-  .concat(CHAPTERS.map((file, i) => BOOK + "data/ch" + String(i + 1).padStart(2, "0") + ".js"));
+  "assets/data/library.js"
+];
+
+const PRECACHE = BASE.concat(
+  BOOKS.flatMap((book) =>
+    [
+      book.dir + "index.html",
+      book.dir + "mock.html",
+      book.dir + "wrong.html",
+      book.dir + "data/book.js"
+    ]
+      .concat(book.chapters.map((file) => book.dir + "chapters/" + file))
+      .concat(book.chapters.map((file, i) => book.dir + "data/ch" + String(i + 1).padStart(2, "0") + ".js"))
+  )
+);
 
 self.addEventListener("install", (event) => {
   event.waitUntil(

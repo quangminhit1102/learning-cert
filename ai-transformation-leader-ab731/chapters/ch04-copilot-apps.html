@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Certification Library">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <title>Chapter 4 · Microsoft Copilot Across Apps — AB-731</title>
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/shell.css">
+</head>
+<body data-page="chapter" data-book="ab731" data-chapter="ch04" data-data="CH04" data-root="../.." data-book-root="..">
+  <div class="backdrop"></div>
+  <div class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <div class="main">
+      <header class="topbar">
+        <button class="btn ghost small" id="menu-toggle" type="button" aria-label="Open menu">☰</button>
+        <span class="crumb">Chapter 04 / 08</span>
+        <button class="btn small" id="print-cheat" type="button">Print cheat sheet</button>
+        <button class="btn small" id="theme-toggle" type="button"><span class="theme-label">Light</span></button>
+      </header>
+
+      <article class="chapter">
+        <div class="eyebrow">Chapter 04 <span>Microsoft Copilot Across Apps</span></div>
+        <h1>Microsoft Copilot across apps</h1>
+        <p class="lead">Domain 2 (35–40%) is about knowing what Microsoft's AI products do, where they fit a business
+          process, and how to mitigate their risks. Here we start with Copilot and Microsoft Graph.</p>
+
+        <div class="big-picture">
+          <div class="eyebrow">Core idea</div>
+          <p>Microsoft Copilot is the AI layer across Microsoft 365 apps and chat, grounded in your organization's
+            data through Microsoft Graph. Capabilities depend on the edition and licensing you buy.</p>
+        </div>
+
+        <section>
+          <h2><span class="kicker">Recall check</span>5 things you must remember</h2>
+          <ol class="recall">
+            <li><details><summary>What is Microsoft Copilot?</summary>
+              <p>The AI assistant (formerly Microsoft 365 Copilot) that works across Microsoft 365 apps and chat.</p></details></li>
+            <li><details><summary>What does Copilot Chat provide?</summary>
+              <p>A standalone chat experience on web and mobile, grounded in your work context when licensed.</p></details></li>
+            <li><details><summary>What role does Microsoft Graph play?</summary>
+              <p>It supplies organizational data and context, enforcing permissions so Copilot only surfaces what a user may see.</p></details></li>
+            <li><details><summary>How do capabilities differ by edition?</summary>
+              <p>Features vary by license/edition; you must map the needed capability to the right plan.</p></details></li>
+            <li><details><summary>How do you mitigate Copilot risk?</summary>
+              <p>Apply safety controls, permissions, review, and responsible AI practices across the integrated solution.</p></details></li>
+          </ol>
+        </section>
+
+        <section id="ghi-chu-map">
+          <h2><span class="kicker">Notes</span>Map business needs to Copilot</h2>
+          <ul>
+            <li><strong>Drafting and summarizing</strong> (Word, Outlook) → document and email work.</li>
+            <li><strong>Analysis and visualization</strong> (Excel, PowerPoint) → data insights and slides.</li>
+            <li><strong>Meetings</strong> (Teams) → recaps, action items, follow-ups.</li>
+            <li><strong>Q&amp;A across work content</strong> (Copilot Chat) → chat with organizational context.</li>
+          </ul>
+          <p>A leader's job is to connect each process step to the Copilot experience that shortens it.</p>
+        </section>
+
+        <section id="ghi-chu-phien-ban">
+          <h2><span class="kicker">Notes</span>Copilot Chat, web, and mobile</h2>
+          <p>Copilot Chat offers a conversational interface on web and mobile. With the right licensing, it uses
+            organizational context (mail, files, chats) so answers are relevant to the user's work. Without that
+            context, it behaves like a general assistant.</p>
+          <div class="callout">Product naming note: Microsoft 365 Copilot has been consolidated under the Microsoft
+            Copilot brand. Always confirm which capability is included in the edition you are evaluating.</div>
+        </section>
+
+        <section id="ghi-chu-graph">
+          <h2><span class="kicker">Notes</span>Microsoft Graph as the context layer</h2>
+          <p><em class="term">Microsoft Graph</em> exposes the organization's people, files, mail, calendar, and chats.
+            Copilot uses it to ground answers in the user's work — and Graph enforces the same permissions, so Copilot
+            does not reveal content the user cannot already access.</p>
+        </section>
+
+        <section id="ghi-chu-researcher">
+          <h2><span class="kicker">Notes</span>Integrated solutions and risk mitigation</h2>
+          <p>Copilot is embedded in an integrated solution (apps + Graph + AI). Mitigate risk by:</p>
+          <ul>
+            <li>Reviewing and minimizing permissions (least privilege).</li>
+            <li>Applying responsible AI and content safety controls.</li>
+            <li>Keeping humans in the loop for sensitive outputs.</li>
+            <li>Monitoring usage and validating answers against trusted sources.</li>
+          </ul>
+          <p>In Microsoft 365 Copilot, agents such as <strong>Researcher</strong> (deep research) and
+            <strong>Analyst</strong> (advanced data analysis) extend these capabilities for complex work.</p>
+        </section>
+
+        <section>
+          <h2><span class="kicker">Practice</span>Apply it</h2>
+          <ul class="drills">
+            <li><b>1. Map a process</b>Pick one business process and assign a Copilot experience to each step.</li>
+            <li><b>2. Choose an edition</b>Match a required capability to a Copilot plan and justify it.</li>
+            <li><b>3. Explain Graph</b>In one sentence, describe how Graph keeps answers permission-safe.</li>
+            <li><b>4. Mitigate risk</b>List two controls for a Copilot workflow that drafts customer emails.</li>
+          </ul>
+        </section>
+
+        <section id="cheat-sheet" class="cheatsheet">
+          <h2><span class="kicker">One page</span>Cheat sheet</h2>
+          <div class="cheat-grid">
+            <div>
+              <h3>Where Copilot helps</h3>
+              <ul class="cheat-list">
+                <li>Draft / summarize (Word, Outlook)</li>
+                <li>Analyze / visualize (Excel, PPT)</li>
+                <li>Meetings (Teams)</li>
+                <li>Chat across work content</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Key components</h3>
+              <ul class="cheat-list">
+                <li>Copilot Chat (web + mobile)</li>
+                <li>Microsoft Graph context</li>
+                <li>Researcher / Analyst</li>
+                <li>Edition-dependent features</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Mitigate risk</h3>
+              <ul class="cheat-list">
+                <li>Least privilege</li>
+                <li>Responsible AI controls</li>
+                <li>Human review</li>
+                <li>Validate against sources</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <div class="mark-read" style="margin-top:32px">
+          <button class="btn" id="mark-read" type="button">Mark as read</button>
+          <span class="read-note" id="read-note">Mark the chapter as read to track your progress.</span>
+        </div>
+
+        <section class="quiz panel" id="quiz" style="margin-top:34px">
+          <div class="panel-head">
+            <h2><span class="kicker">Check</span>Quiz</h2>
+            <span class="badge" id="quiz-meta">Q1</span>
+          </div>
+          <div id="quiz-body"></div>
+        </section>
+
+        <section class="cards" id="flashcards" style="margin-top:34px">
+          <div class="panel-head">
+            <h2><span class="kicker">Active recall</span>Flashcards</h2>
+            <span class="badge" id="cards-meta">1/12</span>
+          </div>
+          <div class="panel" id="cards-body"></div>
+        </section>
+
+        <nav class="pager">
+          <a href="ch03-secure-ai-ml.html"><span>Previous chapter</span><strong>3 · Secure AI &amp; ML</strong></a>
+          <a class="next" href="ch05-extend-build.html"><span>Next chapter</span><strong>5 · Extend &amp; build</strong></a>
+        </nav>
+      </article>
+    </div>
+  </div>
+
+  <script src="../data/book.js"></script>
+  <script src="../data/ch04.js"></script>
+  <script src="../../assets/version.js"></script>
+  <script src="../../assets/shell.js"></script>
+  <script src="../../assets/quiz.js"></script>
+  <script src="../../assets/cards.js"></script>
+  <script src="../../assets/pwa.js"></script>
+  <script src="../../assets/firebase-config.js"></script>
+  <script src="../../assets/sync.js"></script>
+</body>
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Certification Library">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <title>Chapter 2 · Prompting, Grounding &amp; RAG — AB-731</title>
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/shell.css">
+</head>
+<body data-page="chapter" data-book="ab731" data-chapter="ch02" data-data="CH02" data-root="../.." data-book-root="..">
+  <div class="backdrop"></div>
+  <div class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <div class="main">
+      <header class="topbar">
+        <button class="btn ghost small" id="menu-toggle" type="button" aria-label="Open menu">☰</button>
+        <span class="crumb">Chapter 02 / 08</span>
+        <button class="btn small" id="print-cheat" type="button">Print cheat sheet</button>
+        <button class="btn small" id="theme-toggle" type="button"><span class="theme-label">Light</span></button>
+      </header>
+
+      <article class="chapter">
+        <div class="eyebrow">Chapter 02 <span>Prompting, Grounding &amp; RAG</span></div>
+        <h1>Prompting, grounding, and RAG</h1>
+        <p class="lead">Output quality is mostly a function of the prompt (how you ask) and the context (what
+          trustworthy data you give the model). Grounding and RAG are how you make answers factual.</p>
+
+        <div class="big-picture">
+          <div class="eyebrow">Core idea</div>
+          <p>Prompt engineering shapes the request; grounding supplies trusted facts; RAG retrieves those facts
+            automatically at query time. Better data beats a bigger model.</p>
+        </div>
+
+        <section>
+          <h2><span class="kicker">Recall check</span>5 things you must remember</h2>
+          <ol class="recall">
+            <li><details><summary>Why does prompt engineering matter?</summary>
+              <p>Clear, well-structured prompts with context and examples produce more accurate, consistent answers.</p></details></li>
+            <li><details><summary>What is grounding?</summary>
+              <p>Anchoring the model in trusted data/context so answers are based on facts, not just model memory.</p></details></li>
+            <li><details><summary>What is RAG?</summary>
+              <p>Retrieval-augmented generation: retrieve relevant documents, add them to the prompt, then generate.</p></details></li>
+            <li><details><summary>How does data quality affect AI?</summary>
+              <p>Data type, quality, and whether the dataset is representative directly shape output quality and fairness.</p></details></li>
+            <li><details><summary>Why is secure AI part of value?</summary>
+              <p>Exposing sensitive data or allowing unauthorized access turns an AI win into a breach.</p></details></li>
+          </ol>
+        </section>
+
+        <section id="ghi-chu-prompt">
+          <h2><span class="kicker">Notes</span>Prompt engineering</h2>
+          <p><em class="term">Prompt engineering</em> is the practice of writing requests that reliably get the desired
+            output. Techniques that improve results:</p>
+          <ul>
+            <li><strong>Be specific</strong> — state the goal, audience, and format.</li>
+            <li><strong>Provide context</strong> — attach the relevant documents/data.</li>
+            <li><strong>Give examples</strong> — show a sample of the desired output (few-shot).</li>
+            <li><strong>Set constraints</strong> — length, tone, and what to avoid.</li>
+            <li><strong>Iterate</strong> — refine the prompt and evaluate results.</li>
+          </ul>
+        </section>
+
+        <section id="ghi-chu-grounding">
+          <h2><span class="kicker">Notes</span>Grounding</h2>
+          <p><em class="term">Grounding</em> means anchoring the model's response in trusted, authoritative content —
+            your policies, product docs, or databases — rather than relying only on what the model learned in
+            training. Grounding reduces fabrication and makes answers auditable. Business requirement: identify a
+            reliable source of truth and keep it current.</p>
+        </section>
+
+        <section id="ghi-chu-rag">
+          <h2><span class="kicker">Notes</span>Retrieval-augmented generation (RAG)</h2>
+          <p><em class="term">RAG</em> automates grounding: when a question arrives, the system <strong>retrieves</strong>
+            the most relevant content from a knowledge source, adds it to the prompt as context, then the model
+            <strong>generates</strong> an answer grounded in that content. RAG is the standard pattern for "answer from
+            our documents" without retraining the model.</p>
+          <div class="callout">RAG quality depends on the knowledge source: outdated, incomplete, or poorly indexed
+            content produces weak answers.</div>
+        </section>
+
+        <section id="ghi-chu-du-lieu">
+          <h2><span class="kicker">Notes</span>Data and secure AI</h2>
+          <ul>
+            <li><strong>Data type</strong> — text, images, structured records; the model and pipeline must fit it.</li>
+            <li><strong>Data quality</strong> — accurate, complete, current data yields trustworthy output.</li>
+            <li><strong>Representative datasets</strong> — data that reflects the real population reduces bias and blind spots.</li>
+            <li><strong>Secure AI</strong> — protect sensitive data, enforce access, and use proper authentication so
+              grounding and RAG never expose content a user should not see.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2><span class="kicker">Practice</span>Apply it</h2>
+          <ul class="drills">
+            <li><b>1. Improve a prompt</b>Rewrite a vague request into one with goal, context, format, and an example.</li>
+            <li><b>2. Map a RAG flow</b>Describe retrieval → context → generation for an internal policy assistant.</li>
+            <li><b>3. Audit the source</b>List two risks of grounding on an outdated knowledge base.</li>
+            <li><b>4. Check access</b>Explain how permissions must apply to retrieved content.</li>
+          </ul>
+        </section>
+
+        <section id="cheat-sheet" class="cheatsheet">
+          <h2><span class="kicker">One page</span>Cheat sheet</h2>
+          <div class="cheat-grid">
+            <div>
+              <h3>Prompting</h3>
+              <ul class="cheat-list">
+                <li>Specific goal</li>
+                <li>Relevant context</li>
+                <li>Examples (few-shot)</li>
+                <li>Constraints + format</li>
+                <li>Iterate</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Grounding</h3>
+              <ul class="cheat-list">
+                <li>Trusted source of truth</li>
+                <li>Reduces fabrication</li>
+                <li>Auditable answers</li>
+              </ul>
+            </div>
+            <div>
+              <h3>RAG</h3>
+              <ul class="cheat-list">
+                <li>Retrieve → add context → generate</li>
+                <li>Answer from your docs</li>
+                <li>No retraining needed</li>
+                <li>Quality = source quality</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <div class="mark-read" style="margin-top:32px">
+          <button class="btn" id="mark-read" type="button">Mark as read</button>
+          <span class="read-note" id="read-note">Mark the chapter as read to track your progress.</span>
+        </div>
+
+        <section class="quiz panel" id="quiz" style="margin-top:34px">
+          <div class="panel-head">
+            <h2><span class="kicker">Check</span>Quiz</h2>
+            <span class="badge" id="quiz-meta">Q1</span>
+          </div>
+          <div id="quiz-body"></div>
+        </section>
+
+        <section class="cards" id="flashcards" style="margin-top:34px">
+          <div class="panel-head">
+            <h2><span class="kicker">Active recall</span>Flashcards</h2>
+            <span class="badge" id="cards-meta">1/12</span>
+          </div>
+          <div class="panel" id="cards-body"></div>
+        </section>
+
+        <nav class="pager">
+          <a href="ch01-genai-foundations.html"><span>Previous chapter</span><strong>1 · Foundations</strong></a>
+          <a class="next" href="ch03-secure-ai-ml.html"><span>Next chapter</span><strong>3 · Secure AI &amp; ML lifecycle</strong></a>
+        </nav>
+      </article>
+    </div>
+  </div>
+
+  <script src="../data/book.js"></script>
+  <script src="../data/ch02.js"></script>
+  <script src="../../assets/version.js"></script>
+  <script src="../../assets/shell.js"></script>
+  <script src="../../assets/quiz.js"></script>
+  <script src="../../assets/cards.js"></script>
+  <script src="../../assets/pwa.js"></script>
+  <script src="../../assets/firebase-config.js"></script>
+  <script src="../../assets/sync.js"></script>
+</body>
+</html>

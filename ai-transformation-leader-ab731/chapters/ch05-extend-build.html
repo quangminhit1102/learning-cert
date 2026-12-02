@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Certification Library">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <title>Chapter 5 · Extend &amp; Build with Copilot — AB-731</title>
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/shell.css">
+</head>
+<body data-page="chapter" data-book="ab731" data-chapter="ch05" data-data="CH05" data-root="../.." data-book-root="..">
+  <div class="backdrop"></div>
+  <div class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <div class="main">
+      <header class="topbar">
+        <button class="btn ghost small" id="menu-toggle" type="button" aria-label="Open menu">☰</button>
+        <span class="crumb">Chapter 05 / 08</span>
+        <button class="btn small" id="print-cheat" type="button">Print cheat sheet</button>
+        <button class="btn small" id="theme-toggle" type="button"><span class="theme-label">Light</span></button>
+      </header>
+
+      <article class="chapter">
+        <div class="eyebrow">Chapter 05 <span>Extend &amp; Build with Copilot</span></div>
+        <h1>Extend and build with Copilot</h1>
+        <p class="lead">Prebuilt Copilot covers common scenarios. For custom processes you must decide whether to
+          build, buy, or extend — and use the right tools: Copilot Studio, Microsoft Graph, and an extensibility
+          framework.</p>
+
+        <div class="big-picture">
+          <div class="eyebrow">Core idea</div>
+          <p>Build vs buy vs extend: buy when a proven product fits; build when the process is unique; extend when
+            you need to connect Copilot to your own data and systems with low-code agents.</p>
+        </div>
+
+        <section>
+          <h2><span class="kicker">Recall check</span>5 things you must remember</h2>
+          <ol class="recall">
+            <li><details><summary>What is Copilot Studio?</summary>
+              <p>A low-code tool to build custom copilots/agents, connect data, and automate workflows.</p></details></li>
+            <li><details><summary>What does Microsoft Graph enable here?</summary>
+              <p>Connecting organizational data to copilots, respecting permissions.</p></details></li>
+            <li><details><summary>Build vs buy vs extend?</summary>
+              <p>Buy = proven product; build = unique need; extend = connect/customize existing Copilot.</p></details></li>
+            <li><details><summary>What is the extensibility framework?</summary>
+              <p>The set of ways to add capabilities: connectors/plugins, agents, and Graph data connections.</p></details></li>
+            <li><details><summary>When to choose custom?</summary>
+              <p>When off-the-shelf does not fit a differentiating, high-value process.</p></details></li>
+          </ol>
+        </section>
+
+        <section id="ghi-chu-studio">
+          <h2><span class="kicker">Notes</span>Copilot Studio</h2>
+          <p><em class="term">Copilot Studio</em> lets makers build custom copilots and agents with low-code tooling.
+            Typical uses:</p>
+          <ul>
+            <li>Answer questions from a specific knowledge source.</li>
+            <li>Automate a workflow (e.g., triage, approvals).</li>
+            <li>Connect to business systems through connectors.</li>
+            <li>Publish the agent to channels such as Teams or the web.</li>
+          </ul>
+        </section>
+
+        <section id="ghi-chu-graph">
+          <h2><span class="kicker">Notes</span>Microsoft Graph for custom solutions</h2>
+          <p>Graph connects copilots to organizational data — files, mail, calendar, people, chats. Because Graph
+            enforces permissions, a custom agent surfaces only what the user is allowed to see. This is the same
+            context layer prebuilt Copilot uses.</p>
+        </section>
+
+        <section id="ghi-chu-build-buy">
+          <h2><span class="kicker">Notes</span>Build vs buy vs extend</h2>
+          <table>
+            <thead><tr><th>Option</th><th>Choose when</th><th>Trade-off</th></tr></thead>
+            <tbody>
+              <tr><td>Buy</td><td>A proven product already fits the need</td><td>Fast, but may not cover unique processes</td></tr>
+              <tr><td>Build</td><td>The process is unique and differentiating</td><td>More control, but higher cost and effort</td></tr>
+              <tr><td>Extend</td><td>You need to connect Copilot to your data/systems</td><td>Balanced: reuse the platform, add custom reach</td></tr>
+            </tbody>
+          </table>
+          <div class="callout">Default to buy or extend; build custom only when the value clearly justifies the cost.</div>
+        </section>
+
+        <section id="ghi-chu-extensibility">
+          <h2><span class="kicker">Notes</span>Extensibility framework</h2>
+          <ul>
+            <li><strong>Connectors / plugins</strong> — let Copilot act on external systems and data.</li>
+            <li><strong>Agents</strong> — specialized copilots for a domain or workflow.</li>
+            <li><strong>Graph connections</strong> — bring organizational content into context safely.</li>
+          </ul>
+          <p>An <em class="term">extensibility framework</em> governs how these pieces are added, secured, and
+            governed consistently across the organization.</p>
+        </section>
+
+        <section>
+          <h2><span class="kicker">Practice</span>Apply it</h2>
+          <ul class="drills">
+            <li><b>1. Decide</b>For three scenarios, pick build, buy, or extend and justify it.</li>
+            <li><b>2. Design an agent</b>Describe a Copilot Studio agent for a common internal request.</li>
+            <li><b>3. Connect data</b>Explain how Graph keeps a custom agent permission-safe.</li>
+            <li><b>4. Govern</b>List two rules an extensibility framework should enforce.</li>
+          </ul>
+        </section>
+
+        <section id="cheat-sheet" class="cheatsheet">
+          <h2><span class="kicker">One page</span>Cheat sheet</h2>
+          <div class="cheat-grid">
+            <div>
+              <h3>Copilot Studio</h3>
+              <ul class="cheat-list">
+                <li>Low-code agents</li>
+                <li>Knowledge + workflows</li>
+                <li>Connectors</li>
+                <li>Publish to Teams/web</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Build / Buy / Extend</h3>
+              <ul class="cheat-list">
+                <li>Buy = fit exists</li>
+                <li>Extend = connect data</li>
+                <li>Build = unique need</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Extensibility</h3>
+              <ul class="cheat-list">
+                <li>Connectors/plugins</li>
+                <li>Agents</li>
+                <li>Graph connections</li>
+                <li>Governed + secure</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <div class="mark-read" style="margin-top:32px">
+          <button class="btn" id="mark-read" type="button">Mark as read</button>
+          <span class="read-note" id="read-note">Mark the chapter as read to track your progress.</span>
+        </div>
+
+        <section class="quiz panel" id="quiz" style="margin-top:34px">
+          <div class="panel-head">
+            <h2><span class="kicker">Check</span>Quiz</h2>
+            <span class="badge" id="quiz-meta">Q1</span>
+          </div>
+          <div id="quiz-body"></div>
+        </section>
+
+        <section class="cards" id="flashcards" style="margin-top:34px">
+          <div class="panel-head">
+            <h2><span class="kicker">Active recall</span>Flashcards</h2>
+            <span class="badge" id="cards-meta">1/12</span>
+          </div>
+          <div class="panel" id="cards-body"></div>
+        </section>
+
+        <nav class="pager">
+          <a href="ch04-copilot-apps.html"><span>Previous chapter</span><strong>4 · Copilot across apps</strong></a>
+          <a class="next" href="ch06-foundry-tools.html"><span>Next chapter</span><strong>6 · Foundry Tools</strong></a>
+        </nav>
+      </article>
+    </div>
+  </div>
+
+  <script src="../data/book.js"></script>
+  <script src="../data/ch05.js"></script>
+  <script src="../../assets/version.js"></script>
+  <script src="../../assets/shell.js"></script>
+  <script src="../../assets/quiz.js"></script>
+  <script src="../../assets/cards.js"></script>
+  <script src="../../assets/pwa.js"></script>
+  <script src="../../assets/firebase-config.js"></script>
+  <script src="../../assets/sync.js"></script>
+</body>
+</html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Certification Library">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <title>Chapter 3 · Secure AI &amp; ML Lifecycle — AB-731</title>
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/shell.css">
+</head>
+<body data-page="chapter" data-book="ab731" data-chapter="ch03" data-data="CH03" data-root="../.." data-book-root="..">
+  <div class="backdrop"></div>
+  <div class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <div class="main">
+      <header class="topbar">
+        <button class="btn ghost small" id="menu-toggle" type="button" aria-label="Open menu">☰</button>
+        <span class="crumb">Chapter 03 / 08</span>
+        <button class="btn small" id="print-cheat" type="button">Print cheat sheet</button>
+        <button class="btn small" id="theme-toggle" type="button"><span class="theme-label">Light</span></button>
+      </header>
+
+      <article class="chapter">
+        <div class="eyebrow">Chapter 03 <span>Secure AI &amp; ML Lifecycle</span></div>
+        <h1>Secure AI and the machine learning lifecycle</h1>
+        <p class="lead">AI transformation must be secure by design. This chapter covers when machine learning adds
+          value, how the ML lifecycle works, and the security controls a leader must insist on.</p>
+
+        <div class="big-picture">
+          <div class="eyebrow">Core idea</div>
+          <p>ML fits when you have a clear objective and good labeled data. Its lifecycle never ends at deployment —
+            monitor and retrain — and every stage must be secured.</p>
+        </div>
+
+        <section>
+          <h2><span class="kicker">Recall check</span>5 things you must remember</h2>
+          <ol class="recall">
+            <li><details><summary>Why is secure AI important?</summary>
+              <p>It protects sensitive data, prevents unauthorized access, and keeps trust and compliance.</p></details></li>
+            <li><details><summary>When does ML add value?</summary>
+              <p>Clear objective, sufficient representative data, and patterns worth predicting — with labels to learn from.</p></details></li>
+            <li><details><summary>The ML lifecycle stages?</summary>
+              <p>Frame problem → prepare data → train → evaluate → deploy → monitor and retrain.</p></details></li>
+            <li><details><summary>Why monitor after deployment?</summary>
+              <p>Data and behavior drift, so performance decays; monitoring and retraining keep the model useful.</p></details></li>
+            <li><details><summary>Key security controls?</summary>
+              <p>App security, data security, authentication, and authorization (least privilege).</p></details></li>
+          </ol>
+        </section>
+
+        <section id="ghi-chu-vi-sao">
+          <h2><span class="kicker">Notes</span>Why secure AI matters</h2>
+          <p>AI systems concentrate valuable data and decision power. A weakness can leak sensitive information,
+            allow unauthorized actions, or produce decisions that violate policy. Security is therefore a business
+            requirement, not a later add-on: define it at the design stage.</p>
+        </section>
+
+        <section id="ghi-chu-ml">
+          <h2><span class="kicker">Notes</span>When ML adds value</h2>
+          <ul>
+            <li><strong>Clear objective</strong> — a well-defined prediction/classification goal.</li>
+            <li><strong>Good data</strong> — sufficient, relevant, labeled data.</li>
+            <li><strong>Patterns exist</strong> — the outcome is learnable from historical examples.</li>
+            <li><strong>Value outweighs cost</strong> — the gain justifies data, build, and operating effort.</li>
+          </ul>
+        </section>
+
+        <section id="ghi-chu-lifecycle">
+          <h2><span class="kicker">Notes</span>The ML lifecycle</h2>
+          <table>
+            <thead><tr><th>Stage</th><th>What happens</th></tr></thead>
+            <tbody>
+              <tr><td>1. Frame problem</td><td>Define objective, success metric, and constraints</td></tr>
+              <tr><td>2. Prepare data</td><td>Collect, clean, label, and split data</td></tr>
+              <tr><td>3. Train</td><td>Fit the model to the training data</td></tr>
+              <tr><td>4. Evaluate</td><td>Test against held-out data and business metrics</td></tr>
+              <tr><td>5. Deploy</td><td>Release into production with monitoring</td></tr>
+              <tr><td>6. Monitor &amp; retrain</td><td>Watch for drift/decay and refresh the model</td></tr>
+            </tbody>
+          </table>
+          <div class="callout">The lifecycle is a loop: deployment is not the finish line. Drift and changing data
+            require ongoing monitoring and retraining.</div>
+        </section>
+
+        <section id="ghi-chu-security">
+          <h2><span class="kicker">Notes</span>Security considerations</h2>
+          <ul>
+            <li><strong>Application security</strong> — harden the app and its integrations.</li>
+            <li><strong>Data security</strong> — encrypt, classify, and protect sensitive data.</li>
+            <li><strong>Authentication</strong> — verify identity of users and services.</li>
+            <li><strong>Authorization</strong> — grant least privilege; limit what each identity can access.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2><span class="kicker">Practice</span>Apply it</h2>
+          <ul class="drills">
+            <li><b>1. Fit check</b>Decide whether three scenarios are good ML candidates and why.</li>
+            <li><b>2. Map the loop</b>Sketch the six lifecycle stages for a churn model.</li>
+            <li><b>3. Find a gap</b>Name one control missing if a model has no monitoring.</li>
+            <li><b>4. Least privilege</b>Give an example of limiting access for an AI service account.</li>
+          </ul>
+        </section>
+
+        <section id="cheat-sheet" class="cheatsheet">
+          <h2><span class="kicker">One page</span>Cheat sheet</h2>
+          <div class="cheat-grid">
+            <div>
+              <h3>ML fits when</h3>
+              <ul class="cheat-list">
+                <li>Clear objective</li>
+                <li>Good labeled data</li>
+                <li>Learnable patterns</li>
+                <li>Value &gt; cost</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Lifecycle</h3>
+              <ul class="cheat-list">
+                <li>Frame → data → train</li>
+                <li>Evaluate → deploy → monitor</li>
+                <li>Loop: retrain on drift</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Security</h3>
+              <ul class="cheat-list">
+                <li>App security</li>
+                <li>Data security</li>
+                <li>Authentication</li>
+                <li>Authorization / least privilege</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <div class="mark-read" style="margin-top:32px">
+          <button class="btn" id="mark-read" type="button">Mark as read</button>
+          <span class="read-note" id="read-note">Mark the chapter as read to track your progress.</span>
+        </div>
+
+        <section class="quiz panel" id="quiz" style="margin-top:34px">
+          <div class="panel-head">
+            <h2><span class="kicker">Check</span>Quiz</h2>
+            <span class="badge" id="quiz-meta">Q1</span>
+          </div>
+          <div id="quiz-body"></div>
+        </section>
+
+        <section class="cards" id="flashcards" style="margin-top:34px">
+          <div class="panel-head">
+            <h2><span class="kicker">Active recall</span>Flashcards</h2>
+            <span class="badge" id="cards-meta">1/12</span>
+          </div>
+          <div class="panel" id="cards-body"></div>
+        </section>
+
+        <nav class="pager">
+          <a href="ch02-prompting-grounding.html"><span>Previous chapter</span><strong>2 · Prompting &amp; RAG</strong></a>
+          <a class="next" href="ch04-copilot-apps.html"><span>Next chapter</span><strong>4 · Microsoft Copilot across apps</strong></a>
+        </nav>
+      </article>
+    </div>
+  </div>
+
+  <script src="../data/book.js"></script>
+  <script src="../data/ch03.js"></script>
+  <script src="../../assets/version.js"></script>
+  <script src="../../assets/shell.js"></script>
+  <script src="../../assets/quiz.js"></script>
+  <script src="../../assets/cards.js"></script>
+  <script src="../../assets/pwa.js"></script>
+  <script src="../../assets/firebase-config.js"></script>
+  <script src="../../assets/sync.js"></script>
+</body>
+</html>
