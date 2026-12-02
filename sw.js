@@ -1,4 +1,4 @@
-const VERSION = "2026-11-18-21";
+const VERSION = "2026-11-18-22";
 const CACHE = "lc-static-" + VERSION;
 const BOOKS = [
   {
